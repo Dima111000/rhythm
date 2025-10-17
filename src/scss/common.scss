@@ -1,0 +1,51 @@
+@use "sass:math";
+
+@use "base/mixins" as *;
+@use "config" as *;
+@use "variables" as *;
+
+// Заголовки, загальні БЕМ блоки та інше...
+
+.title {
+  font-family: "CalSans", sans-serif;
+
+  span {
+    color: $orangeRed;
+  }
+
+  &:is(h1) {
+    @include adaptiveValue("font-size", 56, 30);
+    line-height: math.div(73, 56);
+  }
+
+  &:is(h2) {
+    @include adaptiveValue("font-size", 48, 30);
+    line-height: math.div(68, 48);
+  }
+
+  &:is(h3) {
+    @include adaptiveValue("font-size", 44, 26);
+    line-height: math.div(57, 44);
+  }
+
+  &:is(h4) {
+    @include adaptiveValue("font-size", 32, 24);
+    line-height: math.div(41, 32);
+  }
+
+  &:is(h5) {
+    @include adaptiveValue("font-size", 26, 20);
+    line-height: math.div(33, 26);
+  }
+
+  &:is(h6) {
+    font-size: toRem(18);
+    line-height: math.div(27, 18);
+  }
+}
+
+.text {
+  @include adaptiveValue("font-size", 24, 16);
+  line-height: 1.6;
+  color: $graniteGray;
+}

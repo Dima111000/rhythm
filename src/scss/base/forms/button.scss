@@ -1,0 +1,31 @@
+@use "sass:math";
+
+@use "../mixins" as *;
+@use "../../config" as *;
+@use "../../variables" as *;
+
+//<BUTTONS (a.btn+tab)>
+// Сніппет (HTML): btn
+
+.button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	font-weight: 600;
+	@include adaptiveValue("padding-block", 18, 14);
+	@include adaptiveValue("padding-inline", 48, 24);
+	background-color: $orangeRed;
+	color: $white;
+	@include adaptiveValue("min-block-size", 60, 40);
+	border-radius: toRem(40);
+	transition: all .3s ease 0s;
+	@media (any-hover: hover) {
+		&:hover {
+			background-color: darken($color: $orangeRed, $amount: 8);
+		}
+	}
+	&--fw {
+		width: 100%;
+	}
+}

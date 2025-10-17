@@ -1,0 +1,164 @@
+@use "sass:math";
+
+@use "base/mixins" as *;
+@use "config" as *;
+@use "variables" as *;
+
+//====================================================================================================
+
+.footer {
+  @include adaptiveValue("padding-block-start", 80, 30);
+  @include adaptiveValue("padding-block-end", 43, 30);
+  background-color: $brightGray;
+  // .footer__container
+  &__container {
+  }
+
+  // .footer__body
+  &__body {
+    display: flex;
+    @include adaptiveValue("gap", 50, 30);
+
+    @media (max-width: em($tablet)) {
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    @media (max-width: em($mobileSmall)) {
+      flex-direction: column;
+    }
+  }
+
+  // .footer__copy
+  &__copy {
+    text-align: center;
+    color: $chineseBlack60;
+    @include adaptiveValue("padding-block-start", 80, 30);
+  }
+}
+
+.body-footer {
+  // .body-footer__column
+  &__column {
+    // .body-footer__column_full
+    &_full {
+      flex: 1 1 auto;
+    }
+
+    @media (max-width: em($tablet)) {
+      &:first-child {
+        flex: 1 1 100%;
+      }
+
+      &_full {
+        flex: 0 1 50%;
+      }
+    }
+  }
+
+  // .body-footer__logo
+  &__logo {
+    display: inline-block;
+    &:not(:last-child) {
+      @include adaptiveValue("margin-block-end", 30, 20);
+    }
+  }
+
+  // .body-footer__contacts
+  &__contacts {
+  }
+
+  // .body-footer__menu
+  &__menu {
+    display: flex;
+    justify-content: center;
+    @include adaptiveValue("gap", 120, 60);
+
+    @media (max-width: em($tablet)) {
+      justify-content: space-between;
+    }
+  }
+
+  // .body-footer__social
+  &__social {
+  }
+}
+
+.contacts {
+  // .contacts__item
+  &__item {
+    &:not(:last-child) {
+      @include adaptiveValue("margin-block-end", 20, 15);
+    }
+  }
+
+  // .contacts__link
+  &__link {
+    color: $graniteGray;
+    line-height: 1.6;
+    @include adaptiveValue("padding-inline-start", 43, 30);
+
+    // .contacts__link_mail
+    &_mail {
+      background: url("../img/footer/sms.svg") left center / toRem(24) toRem(24) no-repeat;
+    }
+
+    // .contacts__link_location
+    &_location {
+      background: url("../img/footer/location.svg") left center / toRem(24) toRem(24) no-repeat;
+    }
+  }
+}
+
+.menu-footer {
+  // .menu-footer__column
+  &__column {
+  }
+
+  // .menu-footer__title
+  &__title {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    @include adaptiveValue("margin-block-end", 20, 15);
+    text-transform: uppercase;
+  }
+
+  // .menu-footer__list
+  &__list {
+  }
+
+  // .menu-footer__item
+  &__item {
+    &:not(:last-child) {
+      @include adaptiveValue("margin-block-end", 16, 14);
+    }
+  }
+
+  // .menu-footer__link
+  &__link {
+    color: $chineseBlack60;
+  }
+}
+
+.social-footer {
+  // .social-footer__title
+  &__title {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    @include adaptiveValue("margin-block-end", 20, 15);
+    text-transform: uppercase;
+  }
+
+  // .social-footer__items
+  &__items {
+    display: flex;
+    align-items: center;
+    @include adaptiveValue("gap", 30, 20);
+  }
+
+  // .social-footer__item
+  &__item {
+  }
+}
+
+//====================================================================================================

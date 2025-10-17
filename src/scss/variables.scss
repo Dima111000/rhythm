@@ -1,0 +1,31 @@
+@use "base/mixins" as *;
+@use "config";
+
+$fontFamily: "Poppins";
+$fontSize: toRem(16); // де 14(px) - розмір шрифту за замовчуванням з макету
+
+$white: #FFFFFF;
+$black100: #000000;
+$black016: rgba($color: $black100, $alpha: .16);
+$black80: rgba($color: $black100, $alpha: .80);
+$chineseBlack100: #121212;
+$chineseBlack60: rgba($color: $chineseBlack100, $alpha: .6);
+$chineseBlack40: rgba($color: $chineseBlack100, $alpha: .4);
+$quickSilver: #A4A4A4;
+$graniteGray: #666666;
+$orangeRed: #FF6428;
+$philippineSilver: #B2B2B2;
+$raisinBlack: #262626;
+$oldSilver: #868686;
+$silverSand: #C4C4C4;
+$smokyBlack: #0C0D10;
+$brightGray: #EEEEEE;
+$linear1: linear-gradient(180deg, $black016 50%, $black80 100%);
+$linear2: linear-gradient(207.27deg, #00A0FF 6.16%, #00A1FF 6.75%, #00BEFF 29.14%, #00D2FF 51.41%, #00DFFF 73.33%, #00E3FF 94.5%);
+$linear3: linear-gradient(127.62deg, #32A071 -34.19%, #2DA771 -29.48%, #15CF74 -1.44%, #06E775 20.9%, #00F076 34.6%);
+$linear4: linear-gradient(232.38deg, #FF3A44 15.53%, #C31162 169.58%);
+$linear5: linear-gradient(180deg, #FF8C60 0%, #FF5B1C 100%);
+$linear6: linear-gradient(270deg, #FFE000 -7.58%, #FFBD00 89.71%, #FFA500 177.01%, #FF9C00 230.48%);
+
+// Основні кольори
+$mainColor: $black100; // Колір шрифту за замовчуванням
